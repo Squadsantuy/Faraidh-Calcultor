@@ -1,2 +1,2 @@
 # Faraidh-Calcultor
-Aplikasi sederhana Hidup Warisan
+Aplikasi sederhana Hitung Warisan
